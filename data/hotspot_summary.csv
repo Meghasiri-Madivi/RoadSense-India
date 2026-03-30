@@ -1,0 +1,3 @@
+cluster,accident_count,center_lat,center_lon,risk_level
+0,2907,20.4495328756,79.0205035465655,HIGH
+1,93,27.00379700240089,74.19302120977414,LOW
